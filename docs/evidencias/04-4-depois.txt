@@ -1,0 +1,21 @@
+== 4.4 DEPOIS das ACLs
+BLOQUEADO
+-- saida da app para a internet:
+HTTP/2 200 
+-- servico continua no ar:
+HTTP/1.1 200 OK
+
+name: acl-prod
+description: ""
+egress:
+- action: drop
+  destination: 10.10.20.0/24
+  state: enabled
+ingress:
+- action: drop
+  source: 10.10.20.0/24
+  state: enabled
+config: {}
+used_by:
+- /1.0/networks/net-prod
+project: default

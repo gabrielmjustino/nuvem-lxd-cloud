@@ -1,0 +1,10 @@
+nproc:
+1
+free -m:
+               total        used        free      shared  buff/cache   available
+Mem:             512          65         282           0         164         446
+Swap:            512           0         511
+kernel host:
+6.8.0-138-generic
+kernel container app:
+6.8.0-138-generic

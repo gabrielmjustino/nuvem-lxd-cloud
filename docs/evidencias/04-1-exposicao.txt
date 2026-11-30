@@ -1,0 +1,10 @@
+== 4.1 dispositivos
+eth0
+porta-http
+porta-https
+-- db (nenhum proxy esperado):
+dados
+eth0
+== portas no host
+LISTEN 0      4096               *:8081            *:*    users:(("lxd",pid=43999,fd=7),("lxd",pid=43999,fd=3))
+LISTEN 0      4096               *:8444            *:*    users:(("lxd",pid=44055,fd=7),("lxd",pid=44055,fd=3))

@@ -1,0 +1,15 @@
+info:
+  description: ""
+  driver: dir
+  name: pool-final
+  space used: 12.15GiB
+  total space: 38.09GiB
+used by:
+  instances:
+  - app (project "final-equipe1")
+  - db (project "final-equipe1")
+  - proxy (project "final-equipe1")
+  profiles:
+  - perfil-base
+  volumes:
+  - vol-db (project "final-equipe1")

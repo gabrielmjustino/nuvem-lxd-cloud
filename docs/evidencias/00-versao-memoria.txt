@@ -1,0 +1,5 @@
+Client version: 6.10.1 LTS
+Server version: 6.10.1 LTS
+               total        used        free      shared  buff/cache   available
+Mem:           5.7Gi       293Mi       4.9Gi       1.0Mi       533Mi       5.2Gi
+Swap:          3.8Gi          0B       3.8Gi

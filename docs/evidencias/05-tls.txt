@@ -1,0 +1,21 @@
+HTTP/1.1 200 OK
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            55:4f:76:b8:fd:b4:9f:fe:ca:d0:64:a3:ea:eb:ca:0e:6d:1a:ee:79
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: CN = CA da Equipe 1
+        Validity
+            Not Before: Nov 30 02:59:44 2026 GMT
+            Not After : Nov 30 02:59:44 2027 GMT
+        Subject: CN = servico.lab
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:9a:d3:3b:9e:47:eb:f7:22:5c:70:00:1d:f1:0c:
+                    83:1f:b9:6f:7b:08:51:17:4a:ca:ea:5c:1f:10:48:
+                    22:9f:9f:c1:1d:76:4b:4c:fc:24:4b:95:5e:93:91:
+                    4a:da:da:e5:08:85:27:21:c7:dd:58:38:5c:b4:76:
+                    2f:21:76:bf:b5:cf:49:b1:81:1d:83:c9:9d:9c:4a:
